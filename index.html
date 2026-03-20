@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr-com | Fibra Óptica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#inicio" class="brand">
+        <span class="brand-icon">🚀</span>
+        <span>Dr-com</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#planes">Planes Hogar</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#beneficios">¿Por qué elegirnos?</a>
+        <a href="#contacto">Contacto y Soporte</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#planes" class="btn btn-primary">Ver Planes</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>    
+    <section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge">Fibra óptica en tu zona</span>
+      <h1>La velocidad que <span class="accent">tu casa</span> necesita.</h1>
+      <p>Internet por fibra óptica estable, rápida y sin interrupciones. Elegí el plan ideal para tu hogar y consultá si ya llegamos a tu barrio.</p>
+
+      <div class="hero-actions">
+        <a href="#planes" class="btn btn-primary">Ver Planes</a>
+        <a href="#cobertura" class="btn btn-secondary">Consultar Cobertura</a>
+      </div>
+
+      <div class="hero-points">
+        <span class="point">Instalación rápida</span>
+        <span class="point">Soporte técnico</span>
+        <span class="point">WiFi de alto rendimiento</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Fibra óptica para una conexión más estable.</span>
+        </div>
+        <div class="stat">
+          <strong>24/7</strong>
+          <span>Atención y soporte para clientes.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <span class="fiber-burst"></span>
+      <span class="fiber-burst second"></span>
+    </div>
+  </div>
+</section>
+
+    <section class="section" id="planes">
+      <div class="plans-wrap">
+  <article class="plan-card plan-left reveal-plan">
+    <div class="plan-name">Plan Básico</div>
+    <div class="plan-speed">
+      <strong>50</strong>
+      <span>MEGAS</span>
+    </div>
+    <p class="plan-desc">Ideal para uso básico: navegación, redes sociales y uno o dos dispositivos conectados.</p>
+
+    <ul class="feature-list">
+      <li><span class="check">✓</span> Instalación bonificada</li>
+      <li><span class="check">✓</span> Router WiFi incluido</li>
+      <li><span class="check">✓</span> Soporte técnico</li>
+      <li><span class="check">✓</span> Consumo moderado</li>
+    </ul>
+
+    <a href="#contacto" class="btn btn-secondary">Consultar Ahora</a>
+  </article>
+
+  <article class="plan-card featured plan-center reveal-plan">
+    <span class="plan-tag">Más elegido</span>
+    <div class="plan-name">Plan Full</div>
+    <div class="plan-speed">
+      <strong>300</strong>
+      <span>MEGAS</span>
+    </div>
+    <p class="plan-desc">Pensado para familias conectadas, streaming en alta calidad, juegos online y trabajo remoto sin cortes.</p>
+
+    <ul class="feature-list">
+      <li><span class="check">✓</span> Instalación bonificada</li>
+      <li><span class="check">✓</span> Mayor rendimiento WiFi</li>
+      <li><span class="check">✓</span> Prioridad en soporte</li>
+      <li><span class="check">✓</span> Mejor experiencia multiusuario</li>
+    </ul>
+
+    <a href="#contacto" class="btn btn-primary">Contratar Ahora</a>
+  </article>
+
+  <article class="plan-card plan-right reveal-plan">
+    <div class="plan-name">Plan Esencial</div>
+    <div class="plan-speed">
+      <strong>100</strong>
+      <span>MEGAS</span>
+    </div>
+    <p class="plan-desc">Ideal para navegación diaria, clases virtuales, redes sociales y streaming en varios dispositivos.</p>
+
+    <ul class="feature-list">
+      <li><span class="check">✓</span> Instalación bonificada</li>
+      <li><span class="check">✓</span> Router WiFi incluido</li>
+      <li><span class="check">✓</span> Soporte técnico</li>
+      <li><span class="check">✓</span> Excelente estabilidad</li>
+    </ul>
+
+    <a href="#contacto" class="btn btn-secondary">Consultar Ahora</a>
+  </article>
+</div>
+    </section>
+  <!-- 
+    <section class="section" id="cobertura">
+      <div class="container">
+        <div class="coverage-box">
+          <div class="coverage-grid">
+            <div>
+              <h3>¿Llegamos a tu casa?</h3>
+              <p>Acá podés mostrar las zonas donde ya tenés cobertura. También dejé un buscador simple para que más adelante puedas conectarlo con una base de datos o un listado real de barrios y direcciones.</p>
+
+              <div class="coverage-form">
+                <input id="coverageInput" class="input" type="text" placeholder="Ingresá barrio, zona o calle..." />
+                <button id="coverageButton" class="btn btn-primary" type="button">Verificar Ahora</button>
+              </div>
+
+              <div id="coverageResult" class="coverage-result">
+                Escribí una zona para verificar si tiene cobertura disponible.
+              </div>
+
+              <div class="zones" id="zonesList">
+                <span class="zone-chip">Centro</span>
+                <span class="zone-chip">Barrio Norte</span>
+                <span class="zone-chip">San Juan</span>
+                <span class="zone-chip">La Esmeralda</span>
+                <span class="zone-chip">Villa del Parque</span>
+                <span class="zone-chip">Altos de Varela</span>
+              </div>
+            </div>
+
+            <div class="coverage-map" aria-hidden="true">
+              <span class="map-point one"></span>
+              <span class="map-point two"></span>
+              <span class="map-point three"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+-->
+    <section class="section" id="beneficios">
+      <div class="container">
+        <div class="section-title">
+          <h2>¿Por qué elegir Dr-com?</h2>
+          <p>Una landing clara y profesional para mostrar los beneficios principales del servicio de internet por fibra óptica.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="benefit-icon">⚡</div>
+            <h3>Instalación rápida</h3>
+            <p>Mostrá que tu equipo técnico puede resolver altas nuevas en poco tiempo y dar una atención más cercana.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">⇅</div>
+            <h3>Conexión estable</h3>
+            <p>Ideal para resaltar videollamadas, streaming, redes sociales y el uso simultáneo de varios dispositivos.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">📍</div>
+            <h3>Soporte local</h3>
+            <p>Podés remarcar que el servicio tiene atención cercana en la zona y respuesta más directa para el cliente.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="benefit-icon">📶</div>
+            <h3>WiFi moderno</h3>
+            <p>Una buena sección para hablar de routers, cobertura dentro del hogar y mejor experiencia de navegación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand">
+            <span class="brand-icon">🚀</span>
+            <span>Dr-com</span>
+          </a>
+          <p>Conectando hogares con fibra óptica de alta velocidad, estabilidad real y una experiencia moderna desde la primera visita.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <div class="footer-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#planes">Planes Hogar</a>
+            <a href="#cobertura">Cobertura</a>
+            <a href="#contacto">Contacto y Soporte</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <div class="footer-links">
+            <a href="#">Términos y Condiciones</a>
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Defensa al Consumidor</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <p>Calle 519 1932, Florencio Varela, Buenos Aires</p>
+          <p>+54 11 7080-8383</p>
+          <p>ventas@Dr-com.ar</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Dr-com SRL. Todos los derechos reservados.</span>
+        <span class="status"><span class="status-dot"></span> Servicio operativo</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="#contacto" aria-label="WhatsApp">🟢</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
